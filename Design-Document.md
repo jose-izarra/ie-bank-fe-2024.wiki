@@ -87,26 +87,26 @@ Note: Additionally, Github actions will be used to interact with Azure using its
 
 ## Functional Requirements
 
-1. The system shall display a home page at the root URL.
-2. The system shall allow users to create, view, and delete bank accounts.
-3. The system shall require users to input a "country" field when creating a bank account.
-4. The system shall securely store user data, including account details and country information.
-5. The system shall validate inputs to ensure data integrity.
-6. The system shall protect the main branch from force pushes.
-7. The system shall allow users to view a list of their accounts.
-8. The system shall support error handling for failed account operations.
-9. The system shall restrict access based on user roles.
-10. The system shall provide API endpoints for account creation, viewing, and deletion.
-11. The system shall encrypt data in transit and at rest.
-12. The system shall support automated testing for backend functions.
-13. The system shall log user actions for audit purposes.
-14. The system shall be tested locally before pushing to Github.
-15. The system shall be tested in a UAT environment before production.
-16. The system shall display error messages for invalid actions.
-17. The system shall notify users of successful account operations.
-18. The system shall automatically deploy code to UAT upon successful commit to `main`.
-19. The system shall adhere to corporate security standards and regulations.
-20. The system shall support rollbacks to previous versions if needed.
+1. The system should display a home page at the root URL.
+2. The system should allow users to create, view, and delete bank accounts.
+3. The system should require users to input a "country" field when creating a bank account.
+4. The system should securely store user data, including account details and country information.
+5. The system should validate inputs to ensure data integrity.
+6. The system should protect the main branch from force pushes.
+7. The system should allow users to view a list of their accounts.
+8. The system should support error handling for failed account operations.
+9. The system should restrict access based on user roles.
+10. The system should provide API endpoints for account creation, viewing, and deletion.
+11. The system should encrypt data in transit and at rest.
+12. The system should support automated testing for backend functions.
+13. The system should log user actions for audit purposes.
+14. The system should be tested locally before pushing to Github.
+15. The system should be tested in a UAT environment before production.
+16. The system should display error messages for invalid actions.
+17. The system should notify users of successful account operations.
+18. The system should automatically deploy code to UAT upon successful commit to `main`.
+19. The system should adhere to corporate security standards and regulations.
+20. The system should support rollbacks to previous versions if needed.
 
 ## Non-functional Requirements
 
